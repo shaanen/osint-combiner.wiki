@@ -3,37 +3,45 @@
 Elasticsearch needs a template so it can import the converted JSON data from the scripts the right way. The easiest way to do this is by applying the template to all the newly created indexes in the future. Do this by making the following HTTP PUT request (TIP: Kibana -> Dev tools -> Console):
 
 ```json
-PUT _template/template_osint{
-   "template":"*",
-   "settings":{
-      "number_of_shards":1,
-      "index.mapping.total_fields.limit":7000
-   },
-   "mappings":{
-      "_default_":{
-         "properties":{
-            "ip":{
-               "type":"ip"
-            },
-            "ip_int":{
-               "type":"long"
-            },
-            "ipinfo.location":{
-               "properties":{
-                  "geo":{
-                     "type":"geo_point"
-                  }
-               }
-            },
-            "ipinfo.whois.person.last_modified":{
-               "type":"text"
-            },
-            "ipinfo.whois.last_modified":{
-               "type":"text"
+PUT _template/template_osint
+{
+    "template" : "*",
+    "settings" : {
+        "number_of_shards" : 1,
+        "index.mapping.total_fields.limit": 7000
+    },
+    "mappings" : {
+           "_default_": {
+        "properties": {
+          "ip": {
+            "type": "ip"
+          },
+          "ip_int": {
+            "type": "long"
+          },
+          "ipinfo.location": {
+            "properties": {
+              "geo": {
+                "type": "geo_point"
+              }
             }
-         }
+          },
+          "shodan.location": {
+            "properties": {
+              "geo": {
+                "type": "geo_point"
+              }
+            }
+          },
+          "ipinfo.whois.person.last_modified": {
+           "type": "text"
+          },
+          "ipinfo.whois.last_modified": {
+           "type": "text"
+          }
+        }
       }
-   }
+    }
 }
 ```
 
