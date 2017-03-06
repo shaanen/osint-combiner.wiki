@@ -38,6 +38,9 @@ PUT _template/template_osint
           },
           "ipinfo.whois.last_modified": {
            "type": "text"
+          },
+          "shodan.opts.bitcoin.handshake.nonce": {
+           "type": "text"
           }
         }
       }
