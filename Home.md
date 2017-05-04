@@ -42,7 +42,19 @@ PUT _template/template_osint
           "shodan.opts.bitcoin.handshake.nonce": {
            "type": "text"
           }
+        },
+        "dynamic_templates": [
+        {
+          "censys_timestamps_as_date": {
+            "match_mapping_type": "string",
+            "path_match":   "censys.*.timestamp",
+            "mapping": {
+              "type": "date",
+              "format": "yyyy-MM-dd HH:mm:ss zzz"
+            }
+          }
         }
+      ]
       }
     }
 }
