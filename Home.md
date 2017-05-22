@@ -41,6 +41,17 @@ PUT _template/template_osint
           },
           "shodan.opts.bitcoin.handshake.nonce": {
            "type": "text"
+          },
+          "cves": {
+            "type": "nested",
+            "properties": {
+              "cves":{
+            "type": "keyword"
+              },
+              "links":{
+            "type": "keyword"
+              }
+            }
           }
         },
         "dynamic_templates": [
