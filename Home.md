@@ -43,7 +43,6 @@ PUT _template/template_osint
            "type": "text"
           },
           "cves": {
-            "type": "nested",
             "properties": {
               "cves":{
             "type": "keyword"
