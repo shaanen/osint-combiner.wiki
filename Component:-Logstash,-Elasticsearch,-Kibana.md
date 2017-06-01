@@ -26,7 +26,7 @@ Install Elasticsearch with [this tutorial](https://www.elastic.co/guide/en/elast
 In elasticsearch.yml the following values are changed for this project:
 ## Using 1 VM
 * cluster.name: <cluster_name>
-* network.host: <localhost> 
+* network.host: <localhost>  
 
 ## Using multiple VMs
 * cluster.name: <cluster_name>
