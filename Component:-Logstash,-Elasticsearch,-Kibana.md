@@ -6,6 +6,7 @@ Create a symlink to the configuration file in the cloned git project with:
 `sudo ln -s <location_configfile> /etc/logstash/conf.d/<link_name>`  
 
 Logstash can be executed with **one** of following commands:
+(You also need Elasticsearch installed for executing Logstash with the given configuration file)
 * `sudo -E /usr/share/logstash/bin/logstash -f /etc/logstash/conf.d/10-logstash-shodan.conf`  
 Executes Logstash with the specified configuration file.  
 * `sudo -E /usr/share/logstash/bin/logstash --path.settings=/etc/logstash/conf.d`  
@@ -41,7 +42,7 @@ Set this value with the other VMs IP-addresses
 Install Kibana with [this tutorial](https://www.elastic.co/guide/en/kibana/current/deb.html).
 
 * Make sure Kibana (default port 5601) is only reachable via localhost, and via the NGINX proxy for remote access.
-* Elasticsearch needs a specific mapping to import the data from the scripts. Use the mapping on the page ["Required Elasticsearch mapping for indexes"](https://github.com/sjorsng/osint-combiner/wiki/Required-Elasticsearch-mapping-for-indexes).
+* Elasticsearch needs a specific mapping to import the data from the scripts. Use the mapping on the page ["Required Elasticsearch mapping for indices"](https://github.com/sjorsng/osint-combiner/wiki/Required-Elasticsearch-mapping-for-indices).
 * TIP: Kibana's "Dev Tools" page is very useful to perform actions on the underlying Elasticsearch cluster.
 * More info about Kibana's functionalities can be found [here](https://www.elastic.co/guide/en/kibana/current/tutorial-discovering.html).
 
