@@ -5,8 +5,7 @@ The configuration files for logstash (like [10-logstash.conf](https://github.com
 Create a symlink to the configuration file in the cloned git project with: 
 `sudo ln -s <location_configfile> /etc/logstash/conf.d/<link_name>`  
 
-Logstash can be executed with **one** of following commands:
-(You also need Elasticsearch installed for executing Logstash with the given configuration file)
+Logstash can be executed with **one** of following commands (after installing Elasticsearch also):
 * `sudo -E /usr/share/logstash/bin/logstash -f /etc/logstash/conf.d/10-logstash-shodan.conf`  
 Executes Logstash with the specified configuration file.  
 * `sudo -E /usr/share/logstash/bin/logstash --path.settings=/etc/logstash/conf.d`  
