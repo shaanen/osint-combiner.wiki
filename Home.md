@@ -11,7 +11,8 @@ Follow the next steps to build the osint-combiner environment:
 1. Get a VM (or use a dedicated computer) with a [supported OS](https://www.elastic.co/support/matrix) (we used Ubuntu).
 1. Git clone this project.  
 1. It is advised to put Kibana behind a proxy for security reasons. Check de wiki page ["Component: NGINX reverse proxy"](https://github.com/sjorsng/osint-combiner/wiki/Component:-NGINX-reverse-proxy)
-1. Install Logstash, Elasticsearch and Kibana and configure them with the help of the wiki page ["Component: Logstash, Elasticsearch, Kibana"](https://github.com/sjorsng/osint-combiner/wiki/Component:-Logstash,-Elasticsearch,-Kibana)     
+1. Install Logstash, Elasticsearch and Kibana and configure them with the help of the wiki page ["Component: Logstash, Elasticsearch, Kibana"](https://github.com/sjorsng/osint-combiner/wiki/Component:-Logstash,-Elasticsearch,-Kibana)
+1. Configure and use the scripts with wiki page ["Component: Python scripts"](https://github.com/sjorsng/osint-combiner/wiki/Component:-Python-scripts)    
 
 
 
