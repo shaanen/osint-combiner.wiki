@@ -1,4 +1,4 @@
-Fill the file "config.ini" with the required values:
+Fill the file "config.ini" in the project's root with the required values:
 
 ```
 [osint_sources]
