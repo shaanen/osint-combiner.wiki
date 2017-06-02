@@ -1,3 +1,4 @@
+## Building osint combiner
 The following picture is a visualization of the osint-combiner.
 
 ![Visualization of osint-combiner](https://github.com/sjorsng/osint-combiner/blob/master/docs/osint-combiner.PNG)
