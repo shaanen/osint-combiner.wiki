@@ -21,7 +21,7 @@ X-PACK_PASSWORD: *{(optional) X-PACK SHIELD password here}*
 
 [other]
 
-INSTITUTIONS_FILE:  *{(optional) Path to CSV file containing institutions/organisations. Format is [name,CIDR] where
+INSTITUTIONS_FILE:  *{(optional) Path to CSV file containing institutions/organizations. Format is [name,CIDR] where
 every CIDR belonging to an institution should be a separate entry. The scripts will combine multiple entries to one
 institution with a lists of CIDRS}*
 
@@ -34,7 +34,7 @@ Install the following modules for Python3 (can be installed with easy_install3 o
 
 You can now run the following scripts:
 
-    tofile-*.py files take arguments and can be runned automatically, for example with a CRON job. Run with the '-h' flag for more info;
-    tofile-*-manually.py files will ask for user input interactively;
-    convert-*.py files can convert the resulting files from tofile-*.py to Elasticsearch compatible files, if not already converted with the '-c' flag from tofile-*.py;
-    Scripts in debugscripts/ can be used for debugging purposes.
+* tofile-\*.py files take arguments and can be runned automatically, for example with a CRON job. Run with the '-h' flag for more info;
+* tofile-\*-manually.py files will ask for user input interactively;
+* convert-\*.py files can convert the resulting files from tofile-\*.py to Elasticsearch compatible files, if not already converted with the '-c' flag from tofile-\*.py;
+* Scripts in debugscripts/ can be used for debugging purposes.
