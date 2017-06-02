@@ -25,16 +25,16 @@ Install Elasticsearch with [this tutorial](https://www.elastic.co/guide/en/elast
 
 In elasticsearch.yml the following values are changed for this project:
 ## Using 1 VM
-* cluster.name: <cluster_name>
-* network.host: <localhost>  
+* cluster.name: \<cluster_name\>
+* network.host: \<localhost\>
 
 ## Using multiple VMs
-* cluster.name: <cluster_name>
-* network.host: <IP_of_VM>   
+* cluster.name: \<cluster_name\>
+* network.host: \<IP_of_VM\>   
 WARNING: make sure port 9200-9400 is open **only** to the other VMs of this project!
-* discovery.zen.ping.unicast.hosts: ["<IP>", "<IP>"] 
+* discovery.zen.ping.unicast.hosts: ["\<IP\>", "\<IP\>"] 
 Set this value with the other VMs IP-addresses
-* node.name: <node_name>
+* node.name: \<node_name\>
 
 # Kibana
 
