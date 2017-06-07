@@ -19,6 +19,16 @@ X-PACK_USERNAME: *{(optional) X-PACK SHIELD username here}*
 
 X-PACK_PASSWORD: *{(optional) X-PACK SHIELD password here}*
 
+[email]
+
+EMAIL_ENABLED: *{Whether email notifications (with gmail) on errors/exceptions is enabled (true/false}*
+
+EMAIL_SENDER: *{(optional) email of gmail sender here}*
+
+EMAIL_PASSWORD_SENDER: *{(optional) password of gmail sender here}*
+
+EMAIL_RECEIVER: *{(optional) email receiver of error/exception notifications here}*
+
 [other]
 
 INSTITUTIONS_FILE:  *{(optional) Path to CSV file containing institutions/organizations. Format is [name,CIDR] where
