@@ -17,25 +17,12 @@ PUT _template/template_osint
           "ip_int": {
             "type": "long"
           },
-          "ipinfo.location": {
-            "properties": {
-              "geo": {
-                "type": "geo_point"
-              }
-            }
-          },
           "shodan.location": {
             "properties": {
               "geo": {
                 "type": "geo_point"
               }
             }
-          },
-          "ipinfo.whois.person.last_modified": {
-           "type": "text"
-          },
-          "ipinfo.whois.last_modified": {
-           "type": "text"
           },
           "shodan.opts.bitcoin.handshake.nonce": {
            "type": "text"
@@ -71,6 +58,5 @@ PUT _template/template_osint
 **Mapping explanation**
 * The "ip" field will be used as ID. Every IP element will contain intel about an IP address from difference OSINT sources;
 * "index.mapping.total_fields.limit" will increase the maximum amount of possible fields of the index, so elements will not be lost; 
-* “ipinfo.location.geo” will be a geo_point so you can create worldmaps with it in Kibana;
 * The other mappings will make sure Elasticsearch saves specific datafields as the right datatype. 
 
